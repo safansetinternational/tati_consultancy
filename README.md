@@ -22,10 +22,10 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Deploying on Vercel
 
-Configure the Vercel project with the repository root (`.`) as the **Root
-Directory** and **Next.js** as the framework preset. Use `npm run build` as the
-**Build Command**. Leave the **Output Directory** on the Next.js default
-(`.next`); Vercel handles Next.js routing without a `vercel.json` rewrite.
+Set the **Root Directory** to the repository root (`.`). The root
+[`vercel.json`](./vercel.json) selects the Next.js framework, runs
+`npm run build`, and sets `.next` as the **Output Directory**. Vercel handles
+Next.js routing without SPA rewrites.
 
 Make sure the app source and root configuration files are committed and pushed
 to GitHub before deploying.
