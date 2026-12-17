@@ -13,7 +13,7 @@ export interface CoreValue {
   description: string;
 }
 
-export interface DirectorProfile {
+export interface ManagingPartnerProfile {
   name: string;
   credentials: string;
   role: string;
@@ -26,8 +26,8 @@ export const COMPANY_INFO = {
   entityName: "TATI Growth Consultancy",
   tagline: "STRATEGY. INNOVATION. IMPACT.",
   headline: "Fractional finance, internal controls and strategy implementation",
-  address: "1 Lancester Road, Belvedere",
-  established: "2026",
+  address: "1 Lancester Avenue, Belvedere",
+  // established: "2026",
   combinedExperience: "100+",
   vision:
     "To be a trusted growth partner for businesses across Africa, helping them build resilient operations and grow sustainably.",
@@ -74,87 +74,102 @@ export const CAPABILITIES: CapabilityItem[] = [
     summary:
       "Flexible access to finance directors, financial controllers, finance managers, accountants and tax practitioners on a fractional basis.",
     deliverables: [
-      "Fractional Finance Director & CFO advisory",
-      "Financial Controller & Finance Manager oversight",
-      "Dedicated day-to-day accounting leadership",
-      "Scalable engagement aligned with business growth stages",
+      "Fractional finance director and CFO advisory",
+      "Fractional financial controller and finance manager support",
+      "Fractional accountant and tax practitioner support",
+      "Flexible engagements aligned with your business needs",
     ],
-    impactMetric: "Executive-grade finance leadership at a fraction of full-time overhead",
+    impactMetric: "Experienced finance expertise without full-time overhead",
   },
   {
     id: "bookkeeping-fpa",
     number: "02",
     title: "Bookkeeping, Reporting and Financial Planning",
-    shortTitle: "Reporting & FP&A",
+    shortTitle: "Reporting & Planning",
     summary:
-      "Bookkeeping and accounting for companies, financial reporting and analysis, financial planning, budgeting, forecasting and financial modelling.",
+      "Bookkeeping and accounting, financial reporting and analysis, financial planning, budgeting, forecasting and financial modelling.",
     deliverables: [
-      "Corporate bookkeeping & statutory-ready accounts",
-      "Board-level financial reporting & variance analysis",
-      "Dynamic multi-year budgeting & cash flow forecasting",
-      "Custom financial modelling for expansion & capital allocation",
+      "Bookkeeping and accounting",
+      "Financial reporting and analysis",
+      "Financial planning and budgeting",
+      "Forecasting and financial modelling",
     ],
-    impactMetric: "Decision-ready financial clarity every reporting cycle",
+    impactMetric: "Reliable financial information for informed decisions",
   },
   {
-    id: "taxation",
+    id: "business-strategy",
     number: "03",
-    title: "Taxation",
-    shortTitle: "Taxation",
+    title: "Business and Finance Strategy",
+    shortTitle: "Strategy",
     summary:
-      "Tax planning, preparation of tax returns and comprehensive tax health checks.",
+      "Business and finance strategy design and implementation, with progress monitoring and implementation reviews.",
     deliverables: [
-      "Proactive corporate tax structuring & planning",
-      "Accurate preparation & timely filing of tax returns",
-      "Diagnostic tax health checks & compliance risk mitigation",
-      "Regulatory readiness and audit defense preparation",
+      "Business strategy design",
+      "Finance strategy design",
+      "Strategy implementation",
+      "Progress monitoring and implementation reviews",
     ],
-    impactMetric: "Zero-surprise compliance and optimized tax efficiency",
+    impactMetric: "A clear strategy with practical execution and accountability",
   },
   {
     id: "internal-controls",
     number: "04",
     title: "Internal Controls, Business Processes and Revenue Assurance",
-    shortTitle: "Controls & Assurance",
+    shortTitle: "Controls & Processes",
     summary:
       "Documentation, review and improvement of internal controls and processes, IT controls reviews and advisory support, and revenue assurance services.",
     deliverables: [
-      "Standard Operating Procedures (SOPs) & control matrix design",
-      "IT general controls (ITGC) & information security reviews",
-      "End-to-end revenue assurance & leakage prevention",
-      "Operational workflow re-engineering for audit readiness",
+      "Documentation of internal controls and processes",
+      "Review and improvement of internal controls",
+      "IT controls reviews and advisory support",
+      "Revenue assurance services",
     ],
-    impactMetric: "Protected margins and watertight operational governance",
+    impactMetric: "Stronger controls, efficient processes and reduced revenue leakage",
   },
   {
-    id: "business-strategy",
+    id: "capital-raising",
     number: "05",
-    title: "Business and Finance Strategy",
-    shortTitle: "Strategy Execution",
+    title: "Capital Raising and Structured Financing",
+    shortTitle: "Capital & Financing",
     summary:
-      "Business and finance strategy development, with support for implementation, progress monitoring and implementation reviews.",
+      "Debt and equity financing, project financing, structured finance and treasury advisory management.",
     deliverables: [
-      "Corporate, finance, go-to-market & operational strategy design",
-      "Hands-on execution roadmaps & KPI governance",
-      "Structured milestone tracking & progress monitoring",
-      "Post-implementation reviews and strategic recalibration",
+      "Debt and equity financing",
+      "Project financing",
+      "Structured finance",
+      "Treasury advisory management",
     ],
-    impactMetric: "Bridging the gap between boardroom vision and daily execution",
+    impactMetric: "Fit-for-purpose funding structures that support growth",
   },
   {
-    id: "debt-collection-ecommerce",
+    id: "taxation",
     number: "06",
-    title: "Debt Collection and Online Selling",
-    shortTitle: "Collections & Digital",
+    title: "Taxation",
+    shortTitle: "Taxation",
     summary:
-      "Debt collection services and practical support with selling products online.",
+      "Tax planning, preparation of tax returns and tax health checks.",
     deliverables: [
-      "Structured receivables recovery & ethical debt collection",
-      "Working capital release & credit control frameworks",
-      "E-commerce channel setup & online selling enablement",
-      "Digital order-to-cash reconciliation workflows",
+      "Tax planning",
+      "Preparation of tax returns",
+      "Tax health checks",
+      "Tax compliance and planning support",
     ],
-    impactMetric: "Accelerated cash conversion and expanded digital revenue streams",
+    impactMetric: "Improved tax efficiency and regulatory readiness",
+  },
+  {
+    id: "ai-strategy",
+    number: "07",
+    title: "AI Strategy and Execution",
+    shortTitle: "AI Strategy",
+    summary:
+      "Development of practical AI strategies, identification of high-impact use cases and hands-on implementation to drive efficiency, profitability and growth.",
+    deliverables: [
+      "Practical AI strategy development",
+      "High-impact use case identification",
+      "AI solution implementation",
+      "Efficiency, profitability and growth support",
+    ],
+    impactMetric: "Practical AI adoption that delivers measurable business value",
   },
 ];
 
@@ -175,18 +190,18 @@ export const STRATEGY_PILLARS = [
   "Operational Strategy",
 ];
 
-export const DIRECTORS: DirectorProfile[] = [
+export const MANAGING_PARTNERS: ManagingPartnerProfile[] = [
   {
     name: "Tipei Nyasha",
     credentials: "CA(Z), CISA",
-    role: "Director",
+    role: "Managing Partner",
     focus:
       "Chartered Accountancy, Enterprise Internal Controls, IT Systems Audit & Revenue Assurance",
   },
   {
     name: "Dr Tazvida Gaza",
-    credentials: "ACMA, CGMA, PHD",
-    role: "Director",
+    credentials: "PhD, ACMA, CGMA, ACGI, MBA, MSc - Business Strategy, MIBSA.",
+    role: "Managing Partner",
     focus:
       "Strategic Management Accounting, Corporate Finance Strategy & Organizational Growth Implementation",
   },

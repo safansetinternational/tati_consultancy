@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Plus_Jakarta_Sans } from "next/font/google";
+// @ts-ignore: Next.js provides CSS import type declarations at build time.
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -17,7 +18,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "TATI Growth Consultants | Strategy. Innovation. Impact.",
   description:
-    "Fractional finance, internal controls, taxation, and strategy implementation for resilient businesses across Africa. Based at 1 Lancester Road, Belvedere.",
+    "Fractional finance, internal controls, taxation, and strategy implementation for resilient businesses across Africa. Based at 1 Lancester Avenue, Belvedere.",
   keywords: [
     "TATI Growth Consultants",
     "Fractional Finance",

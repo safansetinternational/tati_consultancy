@@ -2,7 +2,7 @@ import React from "react";
 import { Award, Compass, Shield } from "lucide-react";
 import {
   CREDENTIALS_LIST,
-  DIRECTORS,
+  MANAGING_PARTNERS,
   STRATEGY_PILLARS,
 } from "@/data/consultancyData";
 
@@ -32,39 +32,39 @@ export const PeopleLeadership: React.FC = () => {
           </div>
         </div>
 
-        {/* Directors Showcase */}
+        {/* Managing Partners Showcase */}
         <div className="mb-20">
           <div className="flex items-center gap-3 mb-8">
             <span className="gold-rule-left" />
             <h3 className="text-xs font-bold uppercase tracking-[0.25em] text-navy-900">
-              Directors
+              Managing Partners
             </h3>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
-            {DIRECTORS.map((director) => (
+            {MANAGING_PARTNERS.map((partner) => (
               <div
-                key={director.name}
+                key={partner.name}
                 className="bg-white border border-navy-900/10 p-8 sm:p-10 relative group hover:border-gold-500 transition-colors shadow-sm"
               >
                 <div className="flex items-start justify-between gap-4 mb-6">
                   <div>
                     <span className="inline-block text-[11px] font-bold uppercase tracking-[0.22em] text-gold-600 mb-2">
-                      {director.role}
+                      {partner.role}
                     </span>
                     <h4 className="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
-                      {director.name}
+                      {partner.name}
                     </h4>
                   </div>
                   <span className="bg-navy-900 text-gold-300 px-3.5 py-1.5 text-xs font-bold tracking-[0.16em]">
-                    {director.credentials}
+                    {partner.credentials}
                   </span>
                 </div>
 
                 <div className="gold-hairline my-6" />
 
                 <p className="text-sm sm:text-base text-navy-900/75 leading-relaxed">
-                  {director.focus}
+                  {partner.focus}
                 </p>
               </div>
             ))}

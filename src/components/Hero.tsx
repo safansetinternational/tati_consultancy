@@ -17,12 +17,12 @@ export const Hero: React.FC<HeroProps> = ({ onOpenConsultation }) => {
       <div className="relative max-w-7xl mx-auto px-6 lg:px-10">
         {/* Top Metadata Bar */}
         <div className="flex flex-wrap items-center justify-between gap-4 pb-8 mb-10 border-b border-navy-900/10">
-          <div className="inline-flex items-center gap-3">
+          {/* <div className="inline-flex items-center gap-3">
             <span className="w-2 h-2 bg-gold-400" />
             <span className="text-xs font-bold uppercase tracking-[0.24em] text-navy-900/70">
               Established in {COMPANY_INFO.established} &bull; Pan-African Advisory
             </span>
-          </div>
+          </div> */}
           <div className="inline-flex items-center gap-2 text-xs font-medium text-navy-900/70">
             <MapPin className="w-3.5 h-3.5 text-gold-600" />
             <span>{COMPANY_INFO.address}</span>

@@ -3,7 +3,7 @@
 import React from "react";
 import { MapPin, ArrowUpRight, Building2, Calendar } from "lucide-react";
 import { Logo } from "./Logo";
-import { COMPANY_INFO, DIRECTORS } from "@/data/consultancyData";
+import { COMPANY_INFO, MANAGING_PARTNERS } from "@/data/consultancyData";
 
 interface ContactFooterProps {
   onOpenConsultation: () => void;
@@ -27,7 +27,7 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({
                 strategy?
               </h2>
               <p className="text-sm sm:text-base text-ivory-100/75 max-w-2xl">
-                Schedule a confidential discovery consultation with our directors at
+                Schedule a confidential discovery consultation with our managing partners at
                 our Belvedere office or virtually across Africa.
               </p>
             </div>
@@ -50,10 +50,10 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({
             <p className="text-sm text-ivory-100/70 leading-relaxed max-w-sm">
               {COMPANY_INFO.entityName} &mdash; {COMPANY_INFO.headline}.
             </p>
-            <div className="inline-flex items-center gap-2 text-xs text-gold-300 font-semibold tracking-wider uppercase">
+            {/* <div className="inline-flex items-center gap-2 text-xs text-gold-300 font-semibold tracking-wider uppercase">
               <Calendar className="w-4 h-4" />
               <span>Established in {COMPANY_INFO.established}</span>
-            </div>
+            </div> */}
           </div>
 
           <div className="md:col-span-4 space-y-4">
@@ -72,15 +72,15 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({
 
           <div className="md:col-span-3 space-y-4">
             <h3 className="text-xs font-bold uppercase tracking-[0.24em] text-gold-400">
-              Directors
+              Managing Partners
             </h3>
             <ul className="space-y-3 text-sm">
-              {DIRECTORS.map((d) => (
-                <li key={d.name} className="flex items-start gap-2.5">
+              {MANAGING_PARTNERS.map((partner) => (
+                <li key={partner.name} className="flex items-start gap-2.5">
                   <Building2 className="w-4 h-4 text-gold-400 shrink-0 mt-1" />
                   <div>
-                    <p className="font-semibold text-white">{d.name}</p>
-                    <p className="text-xs text-gold-300/85">{d.credentials}</p>
+                    <p className="font-semibold text-white">{partner.name}</p>
+                    <p className="text-xs text-gold-300/85">{partner.credentials}</p>
                   </div>
                 </li>
               ))}

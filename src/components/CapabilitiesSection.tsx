@@ -72,7 +72,7 @@ export const CapabilitiesSection: React.FC<CapabilitiesSectionProps> = ({
             <div className="flex items-center justify-between pb-6 mb-6 border-b border-navy-900/10">
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.22em] text-gold-600">
                 <Layers className="w-4 h-4" />
-                <span>Capability {activeCap.number} of 06</span>
+                <span>Capability {activeCap.number} of {String(CAPABILITIES.length).padStart(2, "0")}</span>
               </div>
               <span className="text-xs font-semibold text-navy-900/50 uppercase tracking-widest">
                 TATI Practice Area

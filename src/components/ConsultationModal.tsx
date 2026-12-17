@@ -81,7 +81,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
             </h4>
             <p className="text-sm text-navy-900/75 max-w-md mx-auto leading-relaxed">
               Thank you, <span className="font-semibold">{name}</span>. A
-              director from {COMPANY_INFO.entityName} will review your requirements
+              managing partner from {COMPANY_INFO.entityName} will review your requirements
               regarding <span className="font-semibold">{service}</span> and
               respond shortly.
             </p>
@@ -171,7 +171,7 @@ export const ConsultationModal: React.FC<ConsultationModalProps> = ({
               </span>
               <span className="inline-flex items-center gap-1">
                 <MapPin className="w-3.5 h-3.5 text-gold-600" />
-                1 Lancester Rd, Belvedere
+                1 Lancester Avenue, Belvedere
               </span>
             </div>
 
