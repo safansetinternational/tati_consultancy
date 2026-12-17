@@ -79,7 +79,7 @@ export const ContactFooter: React.FC<ContactFooterProps> = ({
                 <li key={partner.name} className="flex items-start gap-2.5">
                   <Building2 className="w-4 h-4 text-gold-400 shrink-0 mt-1" />
                   <div>
-                    <p className="font-semibold text-white">{partner.name}</p>
+                    <p className="font-semibold text-white whitespace-nowrap">{partner.name}</p>
                     <p className="text-xs text-gold-300/85">{partner.credentials}</p>
                   </div>
                 </li>

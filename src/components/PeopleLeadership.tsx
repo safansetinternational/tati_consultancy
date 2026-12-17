@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Award, Compass, Shield } from "lucide-react";
 import {
   CREDENTIALS_LIST,
@@ -41,24 +42,44 @@ export const PeopleLeadership: React.FC = () => {
             </h3>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid lg:grid-cols-2 gap-8">
             {MANAGING_PARTNERS.map((partner) => (
               <div
                 key={partner.name}
                 className="bg-white border border-navy-900/10 p-8 sm:p-10 relative group hover:border-gold-500 transition-colors shadow-sm"
               >
-                <div className="flex items-start justify-between gap-4 mb-6">
-                  <div>
+                <div className="flex flex-col sm:flex-row sm:items-center gap-6 mb-6">
+                  <div className="relative w-28 h-28 shrink-0 overflow-hidden rounded-full border-4 border-gold-400 bg-navy-900 shadow-md">
+                    {partner.image ? (
+                      <Image
+                        src={partner.image}
+                        alt={partner.name}
+                        fill
+                        sizes="112px"
+                        className="object-cover"
+                      />
+                    ) : (
+                      <div className="absolute inset-0 flex items-center justify-center font-serif text-2xl font-bold text-gold-300">
+                        {partner.name
+                          .replace(/^Dr\s+/i, "")
+                          .split(" ")
+                          .map((part) => part[0])
+                          .join("")
+                          .slice(0, 2)}
+                      </div>
+                    )}
+                  </div>
+                  <div className="min-w-0">
                     <span className="inline-block text-[11px] font-bold uppercase tracking-[0.22em] text-gold-600 mb-2">
                       {partner.role}
                     </span>
-                    <h4 className="font-serif text-2xl sm:text-3xl font-bold text-navy-900">
+                    <h4 className="font-serif text-xl sm:text-2xl font-bold text-navy-900 whitespace-nowrap">
                       {partner.name}
                     </h4>
+                    <span className="inline-block mt-4 bg-navy-900 text-gold-300 px-3.5 py-1.5 text-xs font-bold tracking-[0.16em]">
+                      {partner.credentials}
+                    </span>
                   </div>
-                  <span className="bg-navy-900 text-gold-300 px-3.5 py-1.5 text-xs font-bold tracking-[0.16em]">
-                    {partner.credentials}
-                  </span>
                 </div>
 
                 <div className="gold-hairline my-6" />

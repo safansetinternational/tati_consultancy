@@ -18,6 +18,7 @@ export interface ManagingPartnerProfile {
   credentials: string;
   role: string;
   focus: string;
+  image?: string;
 }
 
 export const COMPANY_INFO = {
